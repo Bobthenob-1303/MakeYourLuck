@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luck Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <main>
+
+    <h1>Luck Generator</h1>
+
+
+    <div class="card-container" id="card-container" role="button" tabindex="0">
+      <div class="card-flipper" id="card-flipper">
+        <div class="card-face card-back">
+          <span class="tap-hint">tap</span>
+        </div>
+        <div class="card-face card-front">
+          <img id="card-img" src="" alt="Playing card" />
+        </div>
+      </div>
+    </div>
+
+
+    <div class="advice-panel" id="advice-panel">
+      <div class="loading" id="advice-loading">
+        <span></span><span></span><span></span>
+      </div>
+      <p class="advice-text" id="advice-text"></p>
+    </div>
+
+
+    <div class="controls" id="controls">
+      <button class="ctrl-btn" id="btn-draw-again">draw again</button>
+      <button class="ctrl-btn danger" id="btn-remove">remove previous</button>
+      <button class="ctrl-btn danger" id="btn-clear">clear all</button>
+    </div>
+
+
+    <section class="stack-section" id="stack-section">
+      <div class="stack-count" id="stack-count"></div>
+      <div class="stack" id="stack"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
